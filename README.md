@@ -22,3 +22,5 @@ The program creates the output directory if needed and writes the sentence to `e
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Entered for [this make.fun bounty](https://make.fun/bounty/u-bryanphan-one-sentence-engineer-horror-5d9069a2).
